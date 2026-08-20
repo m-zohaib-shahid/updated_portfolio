@@ -58,7 +58,7 @@ export const Hero: React.FC<HeroProps> = ({ onOpenTerminal }) => {
     <section className="relative min-h-screen pt-28 sm:pt-36 pb-20 flex items-center justify-center overflow-hidden">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full z-10">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-8 items-center">
-          
+
           {/* Left Column: Text & CTA */}
           <div className="lg:col-span-7 flex flex-col items-start space-y-6 text-left">
             {/* Status Pill */}
@@ -89,7 +89,7 @@ export const Hero: React.FC<HeroProps> = ({ onOpenTerminal }) => {
                 </span>
               </h1>
               <p className="text-gray-300 text-base sm:text-lg max-w-2xl leading-relaxed">
-                Hi, I&apos;m <span className="text-white font-semibold underline decoration-cyber-cyan/50">Zohaib Shahid</span>. Computer Science Student at Lahore Garrison University, former Data Analyst Intern at <span className="text-cyber-cyan font-medium">Deloitte</span>, and Founder at <span className="text-cyber-purple font-medium">Laizo Sync</span>.
+                Hi, I&apos;m <span className="text-white font-semibold underline decoration-cyber-cyan/50">M Zohaib Shahid</span>. Computer Science Student at Lahore Garrison University, former Data Analyst Intern at <span className="text-cyber-cyan font-medium">Deloitte</span>, and Founder at <span className="text-cyber-purple font-medium">Laizo Sync</span>.
               </p>
             </motion.div>
 
@@ -197,7 +197,7 @@ export const Hero: React.FC<HeroProps> = ({ onOpenTerminal }) => {
               </div>
 
               {/* FLOATING 3D ANTI-GRAVITY NODES (React to Mouse Magnetism & Parallax) */}
-              
+
               {/* Floating Node 1: Power BI & Data Analytics (Top-Right) */}
               <motion.div
                 style={{ x: floatNode1X, y: floatNode1Y }}

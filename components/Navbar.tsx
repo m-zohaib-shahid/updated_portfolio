@@ -37,11 +37,10 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenTerminal }) => {
   return (
     <header className="fixed top-0 left-0 right-0 z-40 px-4 sm:px-8 pt-4 transition-all duration-300">
       <div
-        className={`max-w-7xl mx-auto rounded-2xl transition-all duration-300 ${
-          isScrolled
+        className={`max-w-7xl mx-auto rounded-2xl transition-all duration-300 ${isScrolled
             ? "glass-panel py-3 px-5 border border-white/10 shadow-2xl shadow-cyber-cyan/5"
             : "bg-transparent py-4 px-4"
-        }`}
+          }`}
       >
         <div className="flex items-center justify-between">
           {/* Brand Logo */}
@@ -108,11 +107,10 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenTerminal }) => {
                 toggleMute();
               }}
               onMouseEnter={playHoverSound}
-              className={`p-2 rounded-xl border transition-all ${
-                isMuted
+              className={`p-2 rounded-xl border transition-all ${isMuted
                   ? "bg-white/5 border-white/10 text-gray-400 hover:text-white"
                   : "bg-cyber-cyan/10 border-cyber-cyan/30 text-cyber-cyan shadow-sm shadow-cyber-cyan/20"
-              }`}
+                }`}
               title={isMuted ? "Unmute Cyber Audio" : "Mute Cyber Audio"}
             >
               {isMuted ? <VolumeX className="w-4 h-4" /> : <Volume2 className="w-4 h-4" />}

@@ -27,7 +27,7 @@ export const Footer: React.FC = () => {
     <footer className="relative bg-[#030509] border-t border-white/10 pt-12 pb-8 overflow-hidden z-20">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex flex-col md:flex-row items-center justify-between gap-6 pb-8 border-b border-white/10">
-          
+
           {/* Brand */}
           <div className="flex items-center space-x-3">
             <div className="w-8 h-8 rounded-xl bg-gradient-to-tr from-cyber-cyan via-cyber-purple to-cyber-magenta p-0.5">
@@ -73,7 +73,7 @@ export const Footer: React.FC = () => {
         <div className="pt-6 flex flex-col sm:flex-row items-center justify-between text-[11px] font-mono text-gray-400 gap-2">
           <span>&copy; {new Date().getFullYear()} Zohaib Shahid. All rights reserved.</span>
           <span className="flex items-center gap-1 text-gray-400">
-            Anti-Gravity AI Cyber Architecture // Built with Next.js & Framer Motion
+            Built with Next.js & Framer Motion
           </span>
         </div>
       </div>

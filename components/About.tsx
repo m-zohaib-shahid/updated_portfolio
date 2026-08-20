@@ -41,7 +41,7 @@ export const About: React.FC = () => {
       <div className="absolute top-1/2 left-0 w-96 h-96 bg-cyber-cyan/10 rounded-full blur-3xl pointer-events-none" />
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-        
+
         {/* Section Header */}
         <div className="flex flex-col items-center text-center space-y-3 mb-16">
           <div className="inline-flex items-center space-x-2 px-3 py-1 rounded-full bg-cyber-purple/10 border border-cyber-purple/30 text-cyber-purple text-xs font-mono">
@@ -59,7 +59,7 @@ export const About: React.FC = () => {
 
         {/* Story Grid */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
-          
+
           {/* Main Narrative Card */}
           <motion.div
             initial={{ opacity: 0, x: -30 }}
@@ -73,7 +73,7 @@ export const About: React.FC = () => {
             <div className="space-y-4">
               <div className="flex items-center space-x-2">
                 <Sparkles className="w-5 h-5 text-cyber-cyan animate-pulse" />
-                <h3 className="text-xl font-bold text-white">About Zohaib Shahid</h3>
+                <h3 className="text-xl font-bold text-white">About M Zohaib Shahid</h3>
               </div>
 
               <p className="text-gray-300 text-sm sm:text-base leading-relaxed">
