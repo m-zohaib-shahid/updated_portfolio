@@ -4,6 +4,7 @@ import "./globals.css";
 import { SoundProvider } from "@/components/SoundContext";
 import { CustomCursor } from "@/components/CustomCursor";
 import { ParticleBackground } from "@/components/ParticleBackground";
+import { Analytics } from "@vercel/analytics/next";
 
 const inter = Inter({
   subsets: ["latin"],
@@ -53,6 +54,7 @@ export default function RootLayout({
           <CustomCursor />
           {children}
         </SoundProvider>
+        <Analytics />
       </body>
     </html>
   );
